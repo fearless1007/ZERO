@@ -1,4 +1,5 @@
 **News!!!**   
+Manuscript `Accelerating Heterogeneous Tensor Parallelism via Flexible Workload Control` was accepted and published by IEEE TRANSACTIONS ON BIG DATA in 2026.
 **[12/03/2023]** Manuscript `Accelerating Heterogeneous Tensor Parallelism via Flexible Workload Control` is submitted to ICDE 2024 for under review!!!  
 **[10/21/2023]** Some bugs about priority pruning is solved.   
 **[09/16/2023]** SEMI-migration is available on top of resizing and migration.   
