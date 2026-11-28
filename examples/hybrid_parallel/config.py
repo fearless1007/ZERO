@@ -1,6 +1,6 @@
 from colossalai.amp import AMP_TYPE
 
-# hyperparameters
+# hyperparameter
 # BATCH_SIZE is as per GPU
 # global batch size = BATCH_SIZE x data parallel size
 BATCH_SIZE = 32
